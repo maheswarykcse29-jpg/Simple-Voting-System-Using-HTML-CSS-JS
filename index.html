@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Voting App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Vote Your Favorite Language</h2>
+<div class="buttons">
+<button onclick="vote('Python')">Python</button>
+<button onclick="vote('Java')">Java</button>
+<button onclick="vote('C++')">C++</button>
+</div>
+<h3>Results</h3>
+<p>Python Votes: <span id="python">0</span></p>
+<p>Java Votes: <span id="java">0</span></p>
+<p>C++ Votes: <span id="cpp">0</span></p>
+<p>Total Votes: <span id="total">0</span></p>
+<p id="msg"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
